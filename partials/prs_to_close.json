@@ -7,7 +7,7 @@
   {
     "number": 1835,
     "title": "Agents: include runtime shell",
-    "reason": "failed checks; last commit 10 days ago"
+    "reason": "merge conflicts, failed checks; last commit 10 days ago"
   },
   {
     "number": 1859,
@@ -17,12 +17,12 @@
   {
     "number": 1879,
     "title": "fix: handle 400 status in failover to enable model fallback",
-    "reason": "failed checks; last commit 10 days ago"
+    "reason": "merge conflicts, failed checks; last commit 10 days ago"
   },
   {
     "number": 1943,
     "title": "Add jan.ai provider documentation",
-    "reason": "failed checks; last commit 9 days ago"
+    "reason": "merge conflicts, failed checks; last commit 9 days ago"
   },
   {
     "number": 1962,
@@ -37,7 +37,7 @@
   {
     "number": 2006,
     "title": "fix(cron): prevent scheduler drift for interval jobs [AI]",
-    "reason": "failed checks; last commit 10 days ago"
+    "reason": "merge conflicts, failed checks; last commit 10 days ago"
   },
   {
     "number": 2013,
@@ -52,7 +52,7 @@
   {
     "number": 2027,
     "title": "[AI-Assisted] Fix ExtensionRunner initialization in embedded mode",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 2071,
@@ -67,12 +67,12 @@
   {
     "number": 2084,
     "title": "Add Slack canvas read/create/update support",
-    "reason": "failed checks; last commit 9 days ago"
+    "reason": "merge conflicts, failed checks; last commit 9 days ago"
   },
   {
     "number": 2090,
     "title": "fix: enable shell mode for npm on Windows (#1963)",
-    "reason": "failed checks; last commit 9 days ago"
+    "reason": "merge conflicts, failed checks; last commit 9 days ago"
   },
   {
     "number": 2114,
@@ -87,7 +87,7 @@
   {
     "number": 2123,
     "title": "fix(auth): sync from Claude CLI keychain before OAuth refresh",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2134,
@@ -97,12 +97,12 @@
   {
     "number": 2152,
     "title": "fix(whatsapp): apply humanDelay to block streaming replies",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 2166,
     "title": "fix(node): reconnect stale gateway ws",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 2204,
@@ -127,17 +127,17 @@
   {
     "number": 2228,
     "title": "fix(cron): warn when isolated job won't deliver output",
-    "reason": "failed checks; last commit 9 days ago"
+    "reason": "merge conflicts, failed checks; last commit 9 days ago"
   },
   {
     "number": 2253,
     "title": "fix: sanitize incomplete tool calls with partialJson",
-    "reason": "failed checks; last commit 9 days ago"
+    "reason": "merge conflicts, failed checks; last commit 9 days ago"
   },
   {
     "number": 2340,
     "title": "Agent tool call hooks now fire during tool execution",
-    "reason": "failed checks; last commit 9 days ago"
+    "reason": "merge conflicts, failed checks; last commit 9 days ago"
   },
   {
     "number": 2353,
@@ -147,7 +147,7 @@
   {
     "number": 2413,
     "title": "docs: update Hetzner guide command (--allow-unconfigured)",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 2414,
@@ -157,7 +157,7 @@
   {
     "number": 2416,
     "title": "chore: add detect-secrets baseline and loc check",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2423,
@@ -167,7 +167,7 @@
   {
     "number": 2429,
     "title": "added cerebras as a model provider.",
-    "reason": "failed checks; last commit 9 days ago"
+    "reason": "merge conflicts, failed checks; last commit 9 days ago"
   },
   {
     "number": 2434,
@@ -177,7 +177,7 @@
   {
     "number": 2494,
     "title": "Fix chat.send event routing for TUI",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2515,
@@ -197,12 +197,12 @@
   {
     "number": 2541,
     "title": "fix(agents): add error handling to orphaned message cleanup",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 2556,
     "title": "fix(plugin-install): handle existing plugins and filter workspace deps",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 2557,
@@ -217,7 +217,7 @@
   {
     "number": 2580,
     "title": "Security: SSRF, path traversal, shell injection, and rate limiting protections",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2609,
@@ -232,22 +232,22 @@
   {
     "number": 2657,
     "title": "fix: use TLS 1.2 for gemini-cli and google-antigravity OAuth requests via proxy",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2703,
     "title": "docs(groups): clarify groupAllowFrom vs groups config",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2715,
     "title": "added Nebius Token Factory as a model provider",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2719,
     "title": "fix(error): Fix OpenAI's Rate Limit error being classified as Context Overflow error",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2744,
@@ -262,7 +262,7 @@
   {
     "number": 2761,
     "title": "Security: harden gateway auth exposure",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2772,
@@ -287,12 +287,12 @@
   {
     "number": 2799,
     "title": "fix(imessage): prevent self-chat and outbound echo loops (#2585)",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2805,
     "title": "fix: wire onToolResult to dispatcher for verbose tool summaries",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2806,
@@ -317,7 +317,7 @@
   {
     "number": 2894,
     "title": "iOS: implement dual-connection gateway architecture with deadlock fix",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2902,
@@ -332,7 +332,7 @@
   {
     "number": 2917,
     "title": "Slack: fix thread context + prevent reply spillover",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 2970,
@@ -347,22 +347,22 @@
   {
     "number": 3006,
     "title": "fix(scripts): use local pnpm binary in run-node.mjs if global is missing",
-    "reason": "failed checks; last commit 8 days ago"
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
   },
   {
     "number": 3044,
     "title": "docs: fix references from p-mono to pi-mono",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3045,
     "title": "[AI-Assisted] fix: preserve pending tasks when subagent completes",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3057,
     "title": "Fix TUI footer to show the actual model you're using",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3071,
@@ -377,37 +377,37 @@
   {
     "number": 3109,
     "title": "fix(compaction): resolve model via runtime when ctx.model is undefined",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3125,
     "title": "fix: prevent orphan tool_result errors from streaming failures",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3166,
     "title": "fix(whatsapp): normalize literal newline escape sequences in outbound messages",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3173,
     "title": "docs: clarify moltbot/clawdbot CLI naming fallback",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 3174,
     "title": "Telegram: restore types after removing ts-nocheck",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3175,
     "title": "CLI: allow tui --url client mode",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 3178,
     "title": "fix(extensions): resolve Gemini CLI auth paths on Windows npm installs",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3182,
@@ -417,7 +417,7 @@
   {
     "number": 3186,
     "title": "fix(telegram): sanitize update offset + lock polling",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3188,
@@ -427,7 +427,7 @@
   {
     "number": 3194,
     "title": "fix: skip incomplete tool calls in transcript repair [AI-assisted]",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3196,
@@ -437,7 +437,7 @@
   {
     "number": 3207,
     "title": "fix: use .moltbot for device identity directory",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3223,
@@ -452,7 +452,7 @@
   {
     "number": 3247,
     "title": "[Bug]: Fix session_status tool validation when called with no arguments (#3226)",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3253,
@@ -482,17 +482,17 @@
   {
     "number": 3330,
     "title": "fix(hooks): use pathToFileURL for Windows ESM dynamic import compatibility",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3335,
     "title": "Fixes cron jobs",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3337,
     "title": "fix(macos-app): patch SwiftPM Bundle.module accessor for app bundle",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3357,
@@ -507,12 +507,12 @@
   {
     "number": 3364,
     "title": "refactor(memory): extract vector management to dedicated module",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3368,
     "title": "fix: sessions navigation, DM thread display, and DM thread delivery regression",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 3385,
@@ -522,22 +522,22 @@
   {
     "number": 3391,
     "title": "macOS: fix voice wake crash in trimmedAfterTrigger",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3392,
     "title": "fix(hooks): remove debug console.log statements from session-memory hook",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3396,
     "title": "Config: gateway.unhandledRejections (warn|exit)",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3401,
     "title": "fix(memory-lancedb): improve autoCapture with turn-by-turn processing",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3402,
@@ -562,27 +562,32 @@
   {
     "number": 3421,
     "title": "fix(memory-lancedb): improve capture/recall filtering and relevance",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3424,
     "title": "Use structured concurrency instead of Task.detached in GatewayDiscoveryModel",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3474,
+    "title": "fix(macos): menu bar activity badge not showing during agent work",
+    "reason": "merge conflicts; last commit 4 days ago"
   },
   {
     "number": 3496,
     "title": "fix(tui): handle /model status and /model list subcommands",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3510,
     "title": "fix(voice-call): wait for TTS completion before notify hangup",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3513,
     "title": "fix(docker): add MOLTBOT_STATE_DIR to resolve permission error",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3514,
@@ -597,12 +602,12 @@
   {
     "number": 3521,
     "title": "fix(gemini-auth): handle mise shims and nested node_modules paths",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3534,
     "title": "Update ad-hoc signing instructions in dev setup",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 3561,
@@ -610,14 +615,19 @@
     "reason": "failed checks; last commit 4 days ago"
   },
   {
+    "number": 3564,
+    "title": "fix(plugins): follow symlinks in plugin and hook discovery",
+    "reason": "merge conflicts; last commit 7 days ago"
+  },
+  {
     "number": 3565,
     "title": "fix(sessions): truncate at incomplete tool calls instead of synthetic results",
-    "reason": "failed checks; last commit 7 days ago"
+    "reason": "merge conflicts, failed checks; last commit 7 days ago"
   },
   {
     "number": 3568,
     "title": "fix: preserve parentId chain in transcript entries",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "failed checks; last commit 7 days ago"
   },
   {
     "number": 3580,
@@ -627,52 +637,52 @@
   {
     "number": 3587,
     "title": "fix(message): disable cross-context marker by default (#1782) ",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3591,
     "title": "CLI: add OpenAI-compatible endpoint auth choice",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3622,
     "title": "fix(agents): drop orphan tool results",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 3642,
     "title": "Add repository metadata field for skill transparency",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3647,
     "title": "fix: sanitize tool arguments in session history",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3649,
     "title": "docs: remove numeric model selection references and document /models",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3655,
     "title": "auto-reply: adicionar notifica\u00e7\u00f5es autom\u00e1ticas de conclus\u00e3o de tarefas",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3662,
     "title": "fix(wizard): handle undefined token input during onboarding",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 3686,
     "title": "fix(security): bind temporary media server to loopback by default",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 3687,
     "title": "fix(security): harden zip extraction path validation",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 3691,
@@ -690,19 +700,29 @@
     "reason": "failed checks; last commit 6 days ago"
   },
   {
+    "number": 3707,
+    "title": "fix: repair unpaired tool calls when loading sessions",
+    "reason": "merge conflicts; last commit 3 days ago"
+  },
+  {
     "number": 3711,
     "title": "security: harden App Transport Security (ATS)",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3712,
     "title": "security: mitigate tab-nabbing in UI",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3721,
+    "title": "fix(ui): webchat not displaying chat responses",
+    "reason": "merge conflicts; last commit 6 days ago"
   },
   {
     "number": 3727,
     "title": "fix(googlechat): space type detection for modern API",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3735,
@@ -717,12 +737,12 @@
   {
     "number": 3744,
     "title": "Gateway: fix device pairing when local connection retries with existing non-silent pending request",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3749,
     "title": "fix(plugins): invoke before_compaction and after_compaction hooks during compaction",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3760,
@@ -732,17 +752,22 @@
   {
     "number": 3768,
     "title": "fix(subagent): fix subagent thinking override",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 3770,
+    "title": "fix: write gateway transcripts for CLI provider runs",
+    "reason": "merge conflicts; last commit 6 days ago"
   },
   {
     "number": 3783,
     "title": "Fix/3038 cli name moltbot",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3791,
     "title": "fix: handle OpenAI image_url format in /v1/chat/completions",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3802,
@@ -772,7 +797,7 @@
   {
     "number": 3859,
     "title": "fix(macOS): keep Not configured from snapping back to remote (AI-assisted)",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3872,
@@ -787,17 +812,17 @@
   {
     "number": 3884,
     "title": "Upgrade GitHub Actions for Node 24 compatibility",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3885,
     "title": "Upgrade GitHub Actions to latest versions",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3895,
     "title": "perf: mathematical optimization of vision pipeline via deterministic scaling",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3899,
@@ -807,7 +832,7 @@
   {
     "number": 3904,
     "title": "fix(media): detect binary audio by magic bytes to prevent text misidentification",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 3907,
@@ -822,12 +847,12 @@
   {
     "number": 3921,
     "title": "fix: sanitize fetch headers to prevent ByteString crash on Unicode (fixes #3897)",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 3926,
     "title": "fix(security): disable browser.evaluateEnabled by default",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3933,
@@ -842,27 +867,32 @@
   {
     "number": 3965,
     "title": "Fix Docker Compose configuration for moltbot deployment",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3969,
+    "title": "fix(compact): return clear error for CLI providers",
+    "reason": "merge conflicts; last commit 5 days ago"
   },
   {
     "number": 3973,
     "title": "fix: enhance npm package integrity checks and include critical files",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3993,
     "title": "Fix: Plugin hooks registered but never fire #3249",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 3998,
     "title": "Connect message_sending and message_sent hooks to outbound pipeline",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4003,
     "title": "chore: update issue templates to use \"OpenClaw\" instead of \"Clawdbot\"",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4009,
@@ -872,22 +902,22 @@
   {
     "number": 4010,
     "title": " Prevent crash on unhandled fetch rejections (Closes #3974)",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4015,
     "title": "fix: handle PID reuse in container restart scenarios",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4031,
     "title": "Fix reply post in thread in slack",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4035,
     "title": "fix(tui): ensure UI updates when status changes",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4036,
@@ -927,17 +957,17 @@
   {
     "number": 4081,
     "title": "fix(gateway): install unhandled rejection handler in macOS daemon",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4086,
     "title": "Test/add backoff tests",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4087,
     "title": "Docs: replace Mermaid blocks with pre-rendered diagram images",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4089,
@@ -947,7 +977,7 @@
   {
     "number": 4095,
     "title": "Test/add format duration tests",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4097,
@@ -987,17 +1017,17 @@
   {
     "number": 4207,
     "title": "fix: avoid cron self-deadlock when embedded agent calls cron tools",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4208,
     "title": "fix: enforce allowlist for explicit sends across all channels",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4217,
     "title": "fix: validate model names in models set/fallbacks commands",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4222,
@@ -1005,44 +1035,49 @@
     "reason": "failed checks; last commit 3 days ago"
   },
   {
+    "number": 4226,
+    "title": "Fix/sandbox containerworkdir rw access",
+    "reason": "merge conflicts; last commit 6 days ago"
+  },
+  {
     "number": 4235,
     "title": "fix(media): skip audio in extractFileBlocks + hasBinaryAudioMagic defense-in-depth",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4238,
     "title": "Fix/docker migration atomicity",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4239,
     "title": "fix: don't skip heartbeat when system events are queued",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4243,
     "title": "fix: resolve Node.js punycode deprecation warning",
-    "reason": "failed checks; last commit 6 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4249,
     "title": "fix(telegram): properly nest link tags inside bold/italic formatting",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4253,
     "title": "Handle \"fetch failed\" unhandled rejections as transient",
-    "reason": "merge conflicts, failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
   },
   {
     "number": 4255,
     "title": "fix(diagnostics-otel): complete OpenTelemetry v2.x compatibility",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 4262,
     "title": "Add security architecture diagram to README.md",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "failed checks; last commit 5 days ago"
   },
   {
     "number": 4269,
@@ -1062,7 +1097,7 @@
   {
     "number": 4300,
     "title": "Gateway: prevent OpenAI-compatible client crash on SSE termination",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4312,
@@ -1077,12 +1112,12 @@
   {
     "number": 4337,
     "title": "fix(signal): add group-level allowlist support via groups config",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4364,
     "title": "fix(github-copilot): use gho_ tokens directly without exchange",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4386,
@@ -1097,7 +1132,7 @@
   {
     "number": 4402,
     "title": "fix: store group messages from non-allowlisted senders as pending context",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4403,
@@ -1112,12 +1147,12 @@
   {
     "number": 4432,
     "title": "docs: update molt.bot links in auto response",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4433,
     "title": "Docs: clean up remaining rebrand refs",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4441,
@@ -1127,7 +1162,7 @@
   {
     "number": 4445,
     "title": "fix: resolve Antigravity \"unsupported version\" and tool_use schema validation errors",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4450,
@@ -1137,7 +1172,7 @@
   {
     "number": 4459,
     "title": "fix: enable image input for Kimi K2.5 and refresh stale config model definitions",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4467,
@@ -1152,7 +1187,7 @@
   {
     "number": 4510,
     "title": "fix(security): sanitize error responses in OpenAI-compatible APIs",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4516,
@@ -1165,9 +1200,14 @@
     "reason": "failed checks; last commit 5 days ago"
   },
   {
+    "number": 4534,
+    "title": "fix: packaging and OpenAI vision format conversion",
+    "reason": "merge conflicts; last commit 5 days ago"
+  },
+  {
     "number": 4550,
     "title": "fix: sync google-gemini-cli-auth tokens from external CLI (#3803)",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4562,
@@ -1177,7 +1217,7 @@
   {
     "number": 4563,
     "title": "[AI Assisted - Tested] respect supportsReasoningEffort compat flag for reasoning models - AI Assisted",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4567,
@@ -1187,7 +1227,7 @@
   {
     "number": 4568,
     "title": "fix(signal,windows): preserve group ID case and fix npm spawn ENOENT",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4573,
@@ -1232,17 +1272,17 @@
   {
     "number": 4653,
     "title": "fix(gateway): improve crash resilience for mDNS and network errors",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4663,
     "title": "fix: per-profile browser caching to allow parallel connections",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4664,
     "title": "fix: per-session metadata files to eliminate lock contention",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4679,
@@ -1262,17 +1302,17 @@
   {
     "number": 4693,
     "title": "fix: keep main session displayName on outbound sends",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 4695,
     "title": "Fixed the default CLI image to use published GHCR image",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 4697,
     "title": "fix(sessions): prevent displayName overwrite on outbound sends (#4683)",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4702,
@@ -1282,7 +1322,7 @@
   {
     "number": 4709,
     "title": "fix(daemon): include user bin dirs in macOS LaunchAgent PATH",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4749,
@@ -1292,7 +1332,7 @@
   {
     "number": 4767,
     "title": "fix(agents): handle read alias required schema",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4769,
@@ -1307,7 +1347,7 @@
   {
     "number": 4782,
     "title": "fix: Auto-discover Ollama models without requiring explicit API key",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 4784,
@@ -1317,12 +1357,12 @@
   {
     "number": 4793,
     "title": "hooks: use configured model for slug generator",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4798,
     "title": "fix(slack): preserve case in target IDs",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4825,
@@ -1342,7 +1382,7 @@
   {
     "number": 4845,
     "title": "fix(docs): use relative links in index.md for GitHub compatibility",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4852,
@@ -1357,7 +1397,7 @@
   {
     "number": 4878,
     "title": "fix: string/type handling and API fixes (#4537, #4380, #4373, #4547, #4629)",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4881,
@@ -1382,12 +1422,12 @@
   {
     "number": 4901,
     "title": "Show timezone abbreviation in system prompt",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4922,
     "title": "fix(agents): ensure parallel tool results have correct parentId",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 4936,
@@ -1402,7 +1442,12 @@
   {
     "number": 4997,
     "title": "fix: classify 404/model-not-found errors as failover reason",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4999,
+    "title": "fix(memory-flush): use contextTokens instead of totalTokens for threshold check",
+    "reason": "merge conflicts; last commit 5 days ago"
   },
   {
     "number": 5000,
@@ -1412,52 +1457,52 @@
   {
     "number": 5002,
     "title": "fix(image): increase maxTokens from 512 to 2048 for reasoning models",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 5011,
     "title": "fix(gemini): strip JSON thoughtSignature from tool calls for Gemini 3+",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 5014,
     "title": "fix(agents): detect PID reuse in session write lock",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 5027,
     "title": "fix(auth): use correct OAuth credentials for google-gemini-cli refresh",
-    "reason": "failed checks; last commit 5 days ago"
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
   },
   {
     "number": 5031,
     "title": "fix: add network connection error codes to failover classifier",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "failed checks; last commit 5 days ago"
   },
   {
     "number": 5032,
     "title": "fix: re-run sanitization after limitHistoryTurns to fix orphaned tool results",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "failed checks; last commit 5 days ago"
   },
   {
     "number": 5036,
     "title": "docs: improve Slack setup and troubleshooting guide",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5040,
     "title": "fix(config): migrate audio.transcription with any CLI command",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5042,
     "title": "fix(macos): ensure exec approval prompt displays the command",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5046,
     "title": "schtasks: add helpful hint for 'stub received bad data' error",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5061,
@@ -1472,7 +1517,7 @@
   {
     "number": 5068,
     "title": "fix(mattermost): pass requireMentionOverride to core resolver",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5077,
@@ -1482,7 +1527,7 @@
   {
     "number": 5079,
     "title": "Fix openrouter/auto model",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5080,
@@ -1502,12 +1547,12 @@
   {
     "number": 5115,
     "title": "fix: guard against undefined model.name in Ollama discovery (#5062)",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5168,
     "title": "Fix: force UTF-8 for Windows exec",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5195,
@@ -1517,12 +1562,12 @@
   {
     "number": 5196,
     "title": "fix(config): expand audio transcription CLI allowlist to support whisperx",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5201,
     "title": "Signal: add group mention gating with requireMention config",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5206,
@@ -1532,7 +1577,7 @@
   {
     "number": 5228,
     "title": "Enhance error messages with recovery guidance",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5235,
@@ -1557,12 +1602,12 @@
   {
     "number": 5273,
     "title": "fix: skill frontmatter fixes + description improvements (35 skills)",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5281,
     "title": "fix: skip audio files by extension in extractFileBlocks",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5302,
@@ -1578,6 +1623,11 @@
     "number": 5312,
     "title": "fix(slack): skip users.list API call when all user entries are IDs",
     "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5316,
+    "title": "fix: Add cross-platform process management for Windows gateway port cleanup",
+    "reason": "merge conflicts; last commit 4 days ago"
   },
   {
     "number": 5322,
@@ -1617,17 +1667,17 @@
   {
     "number": 5427,
     "title": "fix: skip audio attachments before buffer analysis (#5382)",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5428,
     "title": "fix(Cron): prevent one-shot loop on skip",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5437,
     "title": "Fix Telegram polling to restart on clean stop (AI-assisted)",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5441,
@@ -1652,7 +1702,7 @@
   {
     "number": 5461,
     "title": "Ollama: add health probe + retry, watchdog, and systemd unit",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5467,
@@ -1697,7 +1747,7 @@
   {
     "number": 5499,
     "title": "fix(voice-call): wait for session creation before sending config update",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5500,
@@ -1737,12 +1787,12 @@
   {
     "number": 5525,
     "title": "Add plugin hook to resolve canonical RoomKey for session identity and FIFO routing",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 5537,
     "title": "fix(voice-call): hang up rejected inbound calls",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5542,
@@ -1752,17 +1802,17 @@
   {
     "number": 5555,
     "title": "fix: skip audio/video from text extraction in extractFileBlocks",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5561,
     "title": "fix(telegram): auto-restart on timeout + lower API timeout to 60s",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5588,
     "title": "fix(media): skip binary audio in file extraction to prevent false UTF-16 detection",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5593,
@@ -1772,7 +1822,7 @@
   {
     "number": 5601,
     "title": "fix: use configured model in llm-slug-generator instead of hardcoded defaults",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5618,
@@ -1787,7 +1837,7 @@
   {
     "number": 5624,
     "title": "add support_human_readable_time_format in cron",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5630,
@@ -1807,7 +1857,7 @@
   {
     "number": 5649,
     "title": "fix(security): harden file permissions and header merging",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5656,
@@ -1822,7 +1872,7 @@
   {
     "number": 5683,
     "title": "fix(cron): default enabled=true + gateway retry logic",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 5688,
@@ -1832,12 +1882,12 @@
   {
     "number": 5693,
     "title": "fix(chat): display error messages when LLM requests fail",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5705,
     "title": "fix(venice-models): improve discovery reliability with retry, timeout, and caching",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5738,
@@ -1847,12 +1897,17 @@
   {
     "number": 5745,
     "title": "fix(telegram): recognize 'timed out' errors as recoverable",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
   },
   {
     "number": 5752,
     "title": "fix: scope rate_limit cooldowns per-model instead of per-profile",
-    "reason": "failed checks; last commit 4 days ago"
+    "reason": "merge conflicts, failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5764,
+    "title": "fix(telegram): enable streaming in private chats without topics",
+    "reason": "merge conflicts; last commit 3 days ago"
   },
   {
     "number": 5808,
@@ -1870,6 +1925,11 @@
     "reason": "failed checks; last commit 3 days ago"
   },
   {
+    "number": 5822,
+    "title": "fix: skip incomplete tool calls with partialJson in session repair",
+    "reason": "merge conflicts; last commit 3 days ago"
+  },
+  {
     "number": 5823,
     "title": "fix(config): exit cleanly on invalid config instead of high CPU loop",
     "reason": "failed checks; last commit 3 days ago"
@@ -1877,7 +1937,7 @@
   {
     "number": 5866,
     "title": "feat: add optional Docker official repo APT source",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 5867,
@@ -1887,7 +1947,7 @@
   {
     "number": 5869,
     "title": "fix: add context window info to /usage full footer",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 5874,
@@ -1902,7 +1962,7 @@
   {
     "number": 5880,
     "title": "fix(wizard): resume interrupted installation from last completed step",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 5882,
@@ -1912,12 +1972,27 @@
   {
     "number": 5884,
     "title": "fix: curly lint errors and formal conformance fork permissions",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5911,
+    "title": "fix(compaction): invoke hooks and prevent delivery race condition",
+    "reason": "merge conflicts; last commit 3 days ago"
+  },
+  {
+    "number": 5912,
+    "title": "feat(plugins): add runtime.outbound.sendToSession for session-aware delivery",
+    "reason": "merge conflicts; last commit 3 days ago"
+  },
+  {
+    "number": 5920,
+    "title": "fix: DeepSeek API compatibility - convert developer role to system (#5704)",
+    "reason": "merge conflicts; last commit 3 days ago"
   },
   {
     "number": 5922,
     "title": "fix(security): add instruction confidentiality directive to system prompt",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 5923,
@@ -1932,7 +2007,7 @@
   {
     "number": 5927,
     "title": "perf: optimize workspace setup and Chrome extension asset loading",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 5945,
@@ -1952,12 +2027,12 @@
   {
     "number": 5958,
     "title": "fix(cron): normalize delivery target comparison to prevent double-delivery",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 5977,
     "title": "fix(ui): handle optional agentId and add updateCronJob function",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 5982,
@@ -1987,7 +2062,7 @@
   {
     "number": 6007,
     "title": "fix(cron): auto-map agentId to accountId for Discord deliveries",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6013,
@@ -1997,12 +2072,12 @@
   {
     "number": 6014,
     "title": "Agents: improve quota exhaustion fallback detection",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6015,
     "title": "CLI: clarify Moonshot AI/Kimi auth option labels based on user feedback",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6017,
@@ -2052,7 +2127,7 @@
   {
     "number": 6079,
     "title": "fix(media): skip audio files regardless of text-like byte content",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6089,
@@ -2062,7 +2137,7 @@
   {
     "number": 6093,
     "title": "fix(discord): enable set-presence action from agent context",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6094,
@@ -2122,7 +2197,7 @@
   {
     "number": 6128,
     "title": "Fail closed when Telnyx webhook public key is missing (voice-call provider)",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6136,
@@ -2132,12 +2207,12 @@
   {
     "number": 6139,
     "title": "Config Reload button not clearing unsaved changes indicator",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6192,
     "title": "Telegram: fix DM Topics thread routing",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6193,
@@ -2147,7 +2222,7 @@
   {
     "number": 6196,
     "title": "iOS: wire node commands and incremental TTS",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6204,
@@ -2197,12 +2272,17 @@
   {
     "number": 6329,
     "title": "Fix signal-cli installation on ARM64 architectures",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6338,
     "title": "fix(agent-runner): drain followup queue on exception",
     "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6372,
+    "title": "fix: pass actual filename for WhatsApp document sends (#5781)",
+    "reason": "merge conflicts; last commit 3 days ago"
   },
   {
     "number": 6374,
@@ -2227,7 +2307,7 @@
   {
     "number": 6391,
     "title": "fix: route logs to stderr during completion script generation",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6419,
@@ -2247,7 +2327,7 @@
   {
     "number": 6433,
     "title": "fix: remove stdout pollution in completion handler",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6435,
@@ -2263,6 +2343,16 @@
     "number": 6437,
     "title": "fix: implement fork bomb prevention with exponential backoff",
     "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6440,
+    "title": "feat(ui): add model picker dialog with provider filtering",
+    "reason": "merge conflicts; last commit 3 days ago"
+  },
+  {
+    "number": 6447,
+    "title": "fix(telegram): auto-restart polling when grammY runner exits silently",
+    "reason": "merge conflicts; last commit 3 days ago"
   },
   {
     "number": 6462,
@@ -2302,12 +2392,12 @@
   {
     "number": 6511,
     "title": "Fix: allow memory flush after compaction during previous flush",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6512,
     "title": "Claude/setup open claw agent f v sqk",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6517,
@@ -2317,12 +2407,17 @@
   {
     "number": 6522,
     "title": "fix(cron): deliver original message when agent response is heartbeat-only",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6524,
+    "title": "fix(ui): use local favicon instead of CDN URL with expired signature",
+    "reason": "merge conflicts; last commit 3 days ago"
   },
   {
     "number": 6532,
     "title": "Web UI: Fix drag and drop image files opening in new tab instead of uploading (#6525)",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6534,
@@ -2337,7 +2432,7 @@
   {
     "number": 6553,
     "title": "feat(slack): expose thread-reply action",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6556,
@@ -2375,6 +2470,11 @@
     "reason": "failed checks; last commit 3 days ago"
   },
   {
+    "number": 6596,
+    "title": "Fix pre-existing formatting issues causing CI failures",
+    "reason": "merge conflicts; last commit 3 days ago"
+  },
+  {
     "number": 6603,
     "title": "fix: use allowAny flag instead of size check for model override validation (#6573)",
     "reason": "failed checks; last commit 3 days ago"
@@ -2402,7 +2502,7 @@
   {
     "number": 6624,
     "title": "Web Configure Wizard: channels + skills + agent runtime + diff + doctor tools",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6630,
@@ -2417,12 +2517,12 @@
   {
     "number": 6641,
     "title": "feat(ui): add per-code-block copy button in chat",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6663,
     "title": "Web UI: handle drag-drop image attachments",
-    "reason": "failed checks; last commit 3 days ago"
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
   },
   {
     "number": 6672,
@@ -2435,8 +2535,33 @@
     "reason": "failed checks; last commit 3 days ago"
   },
   {
+    "number": 6680,
+    "title": "fix(agents): run tool_use/result repair after limitHistoryTurns",
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
+  },
+  {
     "number": 6683,
     "title": "feat(config): add supportsStrictMode compat option for model definitions",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6685,
+    "title": "fix: suppress thinking leak for Synthetic reasoning models",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6687,
+    "title": "fix(session-repair): strip malformed tool_use blocks to prevent permanent session corruption",
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6698,
+    "title": "feat: Add CLI wrapper for Docker integration and update documentation",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6699,
+    "title": "fix(signal): preserve case for Base64 group IDs in target normalization",
     "reason": "failed checks; last commit 3 days ago"
   },
   {
@@ -2457,7 +2582,7 @@
   {
     "number": 7480,
     "title": "feat: Add CoreMemories hierarchical memory system",
-    "reason": "too many commits (23)"
+    "reason": "too many commits (26)"
   },
   {
     "number": 7636,
@@ -2508,11 +2633,6 @@
     "number": 8939,
     "title": "Claude/review self aware architecture 3 ynpt",
     "reason": "too many commits (25)"
-  },
-  {
-    "number": 9108,
-    "title": "fix(auth): improve error message for missing provider API key",
-    "reason": "too many commits (34)"
   },
   {
     "number": 9113,

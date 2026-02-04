@@ -1,11 +1,38 @@
 [
   {
-    "number": 1962,
-    "title": "fix: release session locks on process termination [AI-assisted]",
+    "number": 3607,
+    "title": "fix: Auto-expire auth profile cooldowns when timestamp expires",
     "files_changed": 1,
-    "commits": 2,
+    "commits": 1,
     "fixes_issues": [
-      1951
+      3604
+    ]
+  },
+  {
+    "number": 5112,
+    "title": "fix(nextcloud-talk): sign message content instead of JSON body",
+    "files_changed": 1,
+    "commits": 1,
+    "fixes_issues": [
+      5111
+    ]
+  },
+  {
+    "number": 6400,
+    "title": "fix: set correct mode for Anthropic OAuth auth (#2697)",
+    "files_changed": 1,
+    "commits": 1,
+    "fixes_issues": [
+      2697
+    ]
+  },
+  {
+    "number": 6454,
+    "title": "fix: enable reasoning flag for Kimi K2.5 in Moonshot provider (#6451)",
+    "files_changed": 1,
+    "commits": 1,
+    "fixes_issues": [
+      6451
     ]
   },
   {
@@ -18,6 +45,15 @@
     ]
   },
   {
+    "number": 6509,
+    "title": "fix(slack): pass threadId param in read action",
+    "files_changed": 1,
+    "commits": 1,
+    "fixes_issues": [
+      6363
+    ]
+  },
+  {
     "number": 6518,
     "title": "feat(matrix): add inbound message debouncing",
     "files_changed": 1,
@@ -27,59 +63,66 @@
     ]
   },
   {
-    "number": 7703,
-    "title": "fix: remove Ollama from reasoning tag provider check",
+    "number": 7459,
+    "title": "fix(signal): resolve mention placeholders to actual names",
     "files_changed": 1,
     "commits": 1,
     "fixes_issues": [
-      2279
+      7457
     ]
   },
   {
-    "number": 7760,
-    "title": "fix(agents): resolve message ordering conflict during tool execution",
+    "number": 7562,
+    "title": "fix: nostr plugin filter double-wrapping in subscribeMany",
     "files_changed": 1,
     "commits": 1,
     "fixes_issues": [
-      7694
+      7448
     ]
   },
   {
-    "number": 8282,
-    "title": "Fix: Enable browser downloads via CDP Browser.setDownloadBehavior",
+    "number": 7566,
+    "title": "fix: eliminate punycode deprecation warning",
     "files_changed": 1,
     "commits": 1,
     "fixes_issues": [
-      8268
+      7551
     ]
   },
   {
-    "number": 8292,
-    "title": "Fix: Enable Chrome downloads via CDP Browser.setDownloadBehavior",
+    "number": 7567,
+    "title": "fix: remove false positive context overflow detection",
     "files_changed": 1,
     "commits": 1,
     "fixes_issues": [
-      8268
+      7483
     ]
   },
   {
-    "number": 8484,
-    "title": "fix: infer --auth-choice from API key flags during non-interactive onboarding",
+    "number": 8469,
+    "title": "fix(auth): detect actual keychain account name when writing Claude CLI credentials",
     "files_changed": 1,
     "commits": 1,
     "fixes_issues": [
-      8481
+      8447
     ]
   },
   {
-    "number": 8526,
-    "title": "fix(docker): copy extension package.json files before pnpm install",
+    "number": 8473,
+    "title": "fix(gateway): prevent spurious restarts on meta.lastTouchedAt changes",
     "files_changed": 1,
     "commits": 1,
     "fixes_issues": [
-      5292,
-      6151,
-      6989
+      8442
+    ]
+  },
+  {
+    "number": 8474,
+    "title": "fix(subagent): inherit target agent's model.primary when spawning",
+    "files_changed": 1,
+    "commits": 1,
+    "fixes_issues": [
+      8460
     ]
   },
   {
@@ -89,6 +132,15 @@
     "commits": 2,
     "fixes_issues": [
       8609
+    ]
+  },
+  {
+    "number": 8614,
+    "title": "fix(browser): detect early chromium exit to prevent startup hang",
+    "files_changed": 1,
+    "commits": 1,
+    "fixes_issues": [
+      8611
     ]
   },
   {
@@ -110,300 +162,120 @@
     ]
   },
   {
-    "number": 8671,
-    "title": "fix: skip auth profile cooldown and rotation for format errors",
-    "files_changed": 1,
-    "commits": 2,
-    "fixes_issues": [
-      8434
-    ]
-  },
-  {
-    "number": 8675,
-    "title": "fix: Gemini batch embeddings state path, enum values, and download URL",
-    "files_changed": 1,
+    "number": 6257,
+    "title": "Fix: Create sensitive directories with mode 0o700",
+    "files_changed": 2,
     "commits": 1,
     "fixes_issues": [
-      5774
+      6251
     ]
   },
   {
-    "number": 8677,
-    "title": "fix: add retry logic to OAuth token refresh",
-    "files_changed": 1,
-    "commits": 4,
-    "fixes_issues": [
-      8673
-    ]
-  },
-  {
-    "number": 8683,
-    "title": "fix: Exec approval bypass via client-controlled flags in system.run",
-    "files_changed": 1,
+    "number": 6878,
+    "title": "fix(memory-flush): instruct agents to append rather than overwrite memory files",
+    "files_changed": 2,
     "commits": 1,
     "fixes_issues": [
-      8682
+      6877
     ]
   },
   {
-    "number": 8697,
-    "title": "fix: Playwright download suggested filename allows path traversal writes",
-    "files_changed": 1,
+    "number": 7355,
+    "title": "fix: preserve base64 case in Signal group ID normalization",
+    "files_changed": 2,
     "commits": 1,
     "fixes_issues": [
-      8696
+      7354
     ]
   },
   {
-    "number": 8745,
-    "title": "fix(gateway): respect gateway.port config and --port CLI flag",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      7626
-    ]
-  },
-  {
-    "number": 8749,
-    "title": "fix(whatsapp): apply hierarchical mediaMaxMb config resolution",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      7847
-    ]
-  },
-  {
-    "number": 8755,
-    "title": "feat(install): add Arch Linux support to install.sh",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      8051
-    ]
-  },
-  {
-    "number": 8870,
-    "title": "Gateway: ignore venvs in skills watcher",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      8841
-    ]
-  },
-  {
-    "number": 8941,
-    "title": "fix(telegram): process webhook updates asynchronously",
-    "files_changed": 1,
-    "commits": 2,
-    "fixes_issues": [
-      8907
-    ]
-  },
-  {
-    "number": 8987,
-    "title": "fix(browser): correct Chrome extension path resolution for global npm installs",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      8974
-    ]
-  },
-  {
-    "number": 9031,
-    "title": "fix: write-cli-compat \u2014 derive shim re-exports from barrel\u2192inner bindings",
-    "files_changed": 1,
-    "commits": 4,
-    "fixes_issues": [
-      9015
-    ]
-  },
-  {
-    "number": 9040,
-    "title": "fix(security): throw on config validation failure instead of returning empty config",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      5052
-    ]
-  },
-  {
-    "number": 9043,
-    "title": "fix: graceful degradation when hooks.token is missing",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      3033
-    ]
-  },
-  {
-    "number": 9045,
-    "title": "fix: add clear error message for legacy root-level aliases key",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      7820
-    ]
-  },
-  {
-    "number": 9061,
-    "title": "fix(cron): ensure nextRunAtMs is always set when creating jobs",
-    "files_changed": 1,
-    "commits": 2,
-    "fixes_issues": [
-      9056
-    ]
-  },
-  {
-    "number": 9080,
-    "title": "Fix: Use configured model for memory file slug generation",
-    "files_changed": 1,
-    "commits": 4,
-    "fixes_issues": [
-      9074
-    ]
-  },
-  {
-    "number": 9082,
-    "title": "Fix: FD leak in bash-tools by properly destroying child process streams",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      9068
-    ]
-  },
-  {
-    "number": 9087,
-    "title": "fix(exec): close child stdio streams on session exit",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      9068
-    ]
-  },
-  {
-    "number": 9088,
-    "title": "fix(cron): ensure nextRunAtMs is computed when enabled is undefined (#9056)",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      9056
-    ]
-  },
-  {
-    "number": 9114,
-    "title": "Fix: Reduce NO_TIMEOUT_MS to 24 days to avoid Node.js overflow warning",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      9083
-    ]
-  },
-  {
-    "number": 9126,
-    "title": "fix(macOS): prevent recursive menu nesting in status bar",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      9019
-    ]
-  },
-  {
-    "number": 9137,
-    "title": "fix(doctor): resolve symlinks before comparing state directories",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      9136
-    ]
-  },
-  {
-    "number": 9144,
-    "title": "Fix: Resolve symlinks in doctor state directory check to prevent false positives",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      9136
-    ]
-  },
-  {
-    "number": 9148,
-    "title": "Fix: Speed up shell completion generation from ~4.6s to <200ms",
-    "files_changed": 1,
-    "commits": 2,
-    "fixes_issues": [
-      9129
-    ]
-  },
-  {
-    "number": 9158,
-    "title": "perf(completion): add fast path for cached completions",
-    "files_changed": 1,
-    "commits": 1,
-    "fixes_issues": [
-      9129
-    ]
-  },
-  {
-    "number": 4196,
-    "title": "fix: add missing firecrawl schema to tools.web.fetch config",
+    "number": 7558,
+    "title": "fix: Handle Grammy/Telegram network errors to prevent gateway crashes",
     "files_changed": 2,
     "commits": 2,
     "fixes_issues": [
-      2527
+      7553
     ]
   },
   {
-    "number": 6473,
-    "title": "fix(telegram): include threadId in OriginatingTo for DM topics",
+    "number": 7569,
+    "title": "fix: add null checks to prevent TypeError in subagent spawn",
     "files_changed": 2,
-    "commits": 2,
+    "commits": 1,
     "fixes_issues": [
-      6417
+      7443
     ]
   },
   {
-    "number": 6521,
-    "title": "fix: addressed style issue for chat compose and thread on mobile",
+    "number": 7685,
+    "title": "fix: include transcript usage in /status and session_status token counter",
+    "files_changed": 2,
+    "commits": 1,
+    "fixes_issues": [
+      7681
+    ]
+  },
+  {
+    "number": 8166,
+    "title": "fix(telegram): lifecycle fixes for duplicate messages and auto-recovery [AI-assisted]",
     "files_changed": 2,
     "commits": 3,
     "fixes_issues": [
-      6412
+      8140
     ]
   },
   {
-    "number": 8303,
-    "title": "fix(browser): enable downloads via CDP Browser.setDownloadBehavior",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      8268
-    ]
-  },
-  {
-    "number": 8307,
-    "title": "fix(cron): improve tool description with reliable reminder guidance",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      8298
-    ]
-  },
-  {
-    "number": 8398,
-    "title": "Fix: preserve modelOverride in agent handler (#5369)",
+    "number": 8598,
+    "title": "fix: emit agent events for CLI agents targeting webchat",
     "files_changed": 2,
     "commits": 2,
     "fixes_issues": [
-      5369
+      8583
     ]
   },
   {
-    "number": 8654,
-    "title": "fix(agents): sanitize tool names in session transcript repair (#8595)",
+    "number": 8617,
+    "title": "fix: truncate large console payloads before writing to file log",
+    "files_changed": 2,
+    "commits": 3,
+    "fixes_issues": [
+      8610
+    ]
+  },
+  {
+    "number": 8633,
+    "title": "fix: support wildcard patterns (* and **) in exec allowlist",
     "files_changed": 2,
     "commits": 2,
     "fixes_issues": [
-      8595
+      8585
+    ]
+  },
+  {
+    "number": 8638,
+    "title": "fix: support CIDR ranges in gateway.trustedProxies configuration",
+    "files_changed": 2,
+    "commits": 2,
+    "fixes_issues": [
+      8552
+    ]
+  },
+  {
+    "number": 8642,
+    "title": "fix: improve launchctl bootstrap error messages for GUI domain issues",
+    "files_changed": 2,
+    "commits": 3,
+    "fixes_issues": [
+      8619
+    ]
+  },
+  {
+    "number": 8658,
+    "title": "fix: bind sandbox browser bridge to all interfaces for container access",
+    "files_changed": 2,
+    "commits": 3,
+    "fixes_issues": [
+      8273
     ]
   },
   {
@@ -425,239 +297,30 @@
     ]
   },
   {
-    "number": 8718,
-    "title": "fix: sanitize download filenames to prevent path traversal (CWE-22)",
-    "files_changed": 2,
+    "number": 4358,
+    "title": "fix: trim leading newlines from streaming/block-flush text output",
+    "files_changed": 3,
     "commits": 2,
     "fixes_issues": [
-      8696
+      7689
     ]
   },
   {
-    "number": 8748,
-    "title": "fix(config): add helpful error for root-level aliases key",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      7820
-    ]
-  },
-  {
-    "number": 8752,
-    "title": "fix: add CIDR notation support for trustedProxies config",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      8026
-    ]
-  },
-  {
-    "number": 8782,
-    "title": "fix: resolve relative paths in MEDIA: directive",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      8759
-    ]
-  },
-  {
-    "number": 8787,
-    "title": "fix(web): resolve relative paths in MEDIA directive before reading files",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      8759
-    ]
-  },
-  {
-    "number": 8805,
-    "title": "[Bug Fix][AI-assisted] Refresh Copilot token before expiry and retry on auth errors",
-    "files_changed": 2,
-    "commits": 3,
-    "fixes_issues": [
-      8808
-    ]
-  },
-  {
-    "number": 8815,
-    "title": "fix: correct OpenRouter default model reference (#2373)",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      2373
-    ]
-  },
-  {
-    "number": 8866,
-    "title": "fix(session): remove orphaned tool_result after history trimming",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      8778
-    ]
-  },
-  {
-    "number": 8957,
-    "title": "fix(errors): prevent false positive context overflow detection in normal responses",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      8847
-    ]
-  },
-  {
-    "number": 8979,
-    "title": "fix(sessions_send): avoid unintended A2A flow causing self-echo",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      7804
-    ]
-  },
-  {
-    "number": 8985,
-    "title": "fix(telegram): preserve forum topic context for pairing auto-replies",
-    "files_changed": 2,
+    "number": 4397,
+    "title": "fix: prevent sub-agent announces from bypassing queued user messages",
+    "files_changed": 3,
     "commits": 2,
     "fixes_issues": [
-      8820
+      7690
     ]
   },
   {
-    "number": 9039,
-    "title": "fix(telegram): preserve DM topic threadId in deliveryContext",
-    "files_changed": 2,
-    "commits": 2,
-    "fixes_issues": [
-      8891
-    ]
-  },
-  {
-    "number": 9060,
-    "title": "Fix: Preserve scheduled cron jobs after gateway restart",
-    "files_changed": 2,
-    "commits": 2,
-    "fixes_issues": [
-      9022
-    ]
-  },
-  {
-    "number": 9062,
-    "title": "Fix: daemon-cli barrel exports truncation causing update failures",
-    "files_changed": 2,
-    "commits": 2,
-    "fixes_issues": [
-      9015
-    ]
-  },
-  {
-    "number": 9064,
-    "title": "fix: validate model references against catalog in config.set/patch/apply",
-    "files_changed": 2,
-    "commits": 2,
-    "fixes_issues": [
-      8551
-    ]
-  },
-  {
-    "number": 9076,
-    "title": "fix(media): strip audio attachments after successful transcription",
-    "files_changed": 2,
-    "commits": 2,
-    "fixes_issues": [
-      4197
-    ]
-  },
-  {
-    "number": 9086,
-    "title": "Fix: Discord mention detection when mentionedUsers is incomplete",
-    "files_changed": 2,
-    "commits": 3,
-    "fixes_issues": [
-      9069
-    ]
-  },
-  {
-    "number": 9093,
-    "title": "fix(discord): improve mention detection with limited message content intent (#9069)",
-    "files_changed": 2,
-    "commits": 2,
-    "fixes_issues": [
-      9069
-    ]
-  },
-  {
-    "number": 9106,
-    "title": "fix(matrix): override DM detection for rooms in groups config",
-    "files_changed": 2,
-    "commits": 2,
-    "fixes_issues": [
-      7718
-    ]
-  },
-  {
-    "number": 9122,
-    "title": "fix(webchat): constrain .chat-new-messages to button size",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      8944,
-      8960
-    ]
-  },
-  {
-    "number": 9149,
-    "title": "Fix: Allow QMD backend to work without OpenAI auth",
-    "files_changed": 2,
-    "commits": 3,
-    "fixes_issues": [
-      9143
-    ]
-  },
-  {
-    "number": 9154,
-    "title": "fix(doctor): resolve symlinks before comparing state directories",
-    "files_changed": 2,
-    "commits": 1,
-    "fixes_issues": [
-      9136
-    ]
-  },
-  {
-    "number": 8742,
-    "title": "fix(webchat): hide internal system messages from UI (#7440)",
+    "number": 8471,
+    "title": "fix(subagent): add defensive checks for undefined string fields",
     "files_changed": 3,
     "commits": 1,
     "fixes_issues": [
-      7440
-    ]
-  },
-  {
-    "number": 8743,
-    "title": "fix(llm): cap max_tokens to remaining context window",
-    "files_changed": 3,
-    "commits": 1,
-    "fixes_issues": [
-      7587,
-      7587
-    ]
-  },
-  {
-    "number": 8751,
-    "title": "fix(security): use 0o600 permissions for session transcript files",
-    "files_changed": 3,
-    "commits": 1,
-    "fixes_issues": [
-      7862
-    ]
-  },
-  {
-    "number": 8753,
-    "title": "fix(telegram): add config option to disable acknowledgments",
-    "files_changed": 3,
-    "commits": 1,
-    "fixes_issues": [
-      8029
+      8445
     ]
   },
   {
@@ -670,21 +333,21 @@
     ]
   },
   {
-    "number": 9118,
-    "title": "Fix: Refresh version and commit hash periodically to reflect git updates",
-    "files_changed": 3,
-    "commits": 1,
-    "fixes_issues": [
-      9105
-    ]
-  },
-  {
-    "number": 8538,
-    "title": "Fix: Prevent infinite retry loop in cron isolated tasks (#8520)",
+    "number": 1856,
+    "title": "fix: untrack dist/control-ui build artifacts",
     "files_changed": 4,
     "commits": 1,
     "fixes_issues": [
-      8520
+      1838
+    ]
+  },
+  {
+    "number": 6899,
+    "title": "fix: guard against NaN reserveTokens in compaction safeguard",
+    "files_changed": 4,
+    "commits": 2,
+    "fixes_issues": [
+      7691
     ]
   },
   {
@@ -697,48 +360,12 @@
     ]
   },
   {
-    "number": 8779,
-    "title": "fix(security): use constant-time comparison for token validation",
-    "files_changed": 4,
-    "commits": 3,
-    "fixes_issues": [
-      6021
-    ]
-  },
-  {
-    "number": 9014,
-    "title": "[Fix] Handle both sessions list formats in subagent-spawner hook",
-    "files_changed": 4,
-    "commits": 1,
-    "fixes_issues": [
-      8931
-    ]
-  },
-  {
-    "number": 9124,
-    "title": "fix: improve error messaging when API keys hit spending limits",
-    "files_changed": 4,
-    "commits": 2,
-    "fixes_issues": [
-      9067
-    ]
-  },
-  {
-    "number": 9127,
-    "title": "fix(doctor): clarify default agent labeling",
-    "files_changed": 4,
-    "commits": 2,
-    "fixes_issues": [
-      8947
-    ]
-  },
-  {
-    "number": 8756,
-    "title": "fix(tools): respect model parameter in sessions_spawn",
+    "number": 8024,
+    "title": "fix(slack): resolve channel names via directory for cross-account messaging",
     "files_changed": 5,
     "commits": 1,
     "fixes_issues": [
-      8169
+      8018
     ]
   },
   {
@@ -751,21 +378,12 @@
     ]
   },
   {
-    "number": 9112,
-    "title": "Fix: Prevent double SIGUSR1 restart on model switch",
-    "files_changed": 5,
-    "commits": 3,
+    "number": 8167,
+    "title": "fix(failover): treat HTTP 5xx errors as failover-worthy [AI-assisted]",
+    "files_changed": 6,
+    "commits": 5,
     "fixes_issues": [
-      9097
-    ]
-  },
-  {
-    "number": 9156,
-    "title": "fix(status): refresh version/commit on gateway restart",
-    "files_changed": 5,
-    "commits": 1,
-    "fixes_issues": [
-      9105
+      8112
     ]
   },
   {
@@ -778,15 +396,6 @@
     ]
   },
   {
-    "number": 3527,
-    "title": "fix: detect and manage systemd system services",
-    "files_changed": 7,
-    "commits": 17,
-    "fixes_issues": [
-      1818
-    ]
-  },
-  {
     "number": 9012,
     "title": "fix(memory): resilient flush for large sessions [AI-assisted]",
     "files_changed": 7,
@@ -796,25 +405,21 @@
     ]
   },
   {
-    "number": 8975,
-    "title": "feat(feishu): comprehensive enhancements for Feishu channel",
-    "files_changed": 12,
-    "commits": 11,
+    "number": 4319,
+    "title": "fix(agents): avoid global lane lock during auto-compaction + prevent double-compaction",
+    "files_changed": 8,
+    "commits": 1,
     "fixes_issues": [
-      8746,
-      8747,
-      8692,
-      8722
+      7688
     ]
   },
   {
-    "number": 7286,
-    "title": "feat(matrix): Add multi-account support to Matrix channel",
-    "files_changed": 13,
-    "commits": 3,
+    "number": 8270,
+    "title": "fix: support snake_case 'tool_use' in transcript repair (#8264)",
+    "files_changed": 24,
+    "commits": 8,
     "fixes_issues": [
-      3165,
-      3085
+      8264
     ]
   }
 ]

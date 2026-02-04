@@ -25,9 +25,9 @@ def is_priority_pr(pr: dict) -> tuple[bool, list[int]]:
         return False, []
 
     # Checks must pass
-    # check_status = pr.get("check_status", "unknown")
-    # if check_status != "success":
-    #     return False, []
+    check_status = pr.get("check_status", "unknown")
+    if check_status != "success":
+        return False, []
 
     # Must reference a fixed issue
     body = pr.get("body", "")
