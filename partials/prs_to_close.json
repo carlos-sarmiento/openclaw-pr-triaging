@@ -1,0 +1,2522 @@
+[
+  {
+    "number": 1822,
+    "title": "Fix: Enable scrolling on the dashboard config page",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 1835,
+    "title": "Agents: include runtime shell",
+    "reason": "failed checks; last commit 10 days ago"
+  },
+  {
+    "number": 1859,
+    "title": "fix(agents): skip extracting tool calls from errored assistant turns",
+    "reason": "failed checks; last commit 10 days ago"
+  },
+  {
+    "number": 1879,
+    "title": "fix: handle 400 status in failover to enable model fallback",
+    "reason": "failed checks; last commit 10 days ago"
+  },
+  {
+    "number": 1943,
+    "title": "Add jan.ai provider documentation",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 1962,
+    "title": "fix: release session locks on process termination [AI-assisted]",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 1984,
+    "title": "fix: identityLinks shares context across channels for per-channel-peer",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2006,
+    "title": "fix(cron): prevent scheduler drift for interval jobs [AI]",
+    "reason": "failed checks; last commit 10 days ago"
+  },
+  {
+    "number": 2013,
+    "title": "fix(signal): replace \ufffc with @uuid/@phone from mentions",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2022,
+    "title": "fix: wire onToolResult callback for verbose tool summaries",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2027,
+    "title": "[AI-Assisted] Fix ExtensionRunner initialization in embedded mode",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 2071,
+    "title": "fix: accept JSON string for cron.add job parameter (#1940)",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2078,
+    "title": "fix: prevent false positive context overflow detection in conversation text",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2084,
+    "title": "Add Slack canvas read/create/update support",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2090,
+    "title": "fix: enable shell mode for npm on Windows (#1963)",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2114,
+    "title": "fix(gateway): close server in canBindToHost error handler",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 2120,
+    "title": "fix(voice-call): check env vars before validation errors",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2123,
+    "title": "fix(auth): sync from Claude CLI keychain before OAuth refresh",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2134,
+    "title": "fix: enable iOS chat messaging via node role",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2152,
+    "title": "fix(whatsapp): apply humanDelay to block streaming replies",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 2166,
+    "title": "fix(node): reconnect stale gateway ws",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 2204,
+    "title": "fix: exclude Linux native builds when downloading signal-cli on macOS/Windows",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2208,
+    "title": "fix: validate E.164 format for Signal account number during onboarding",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2211,
+    "title": "fix(infra): use `where` on Windows for binary detection",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 2213,
+    "title": "fix: normalize toolCall arguments to prevent Anthropic API rejection",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2228,
+    "title": "fix(cron): warn when isolated job won't deliver output",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2253,
+    "title": "fix: sanitize incomplete tool calls with partialJson",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2340,
+    "title": "Agent tool call hooks now fire during tool execution",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2353,
+    "title": "fix: ensure api field is set for inline provider models",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2413,
+    "title": "docs: update Hetzner guide command (--allow-unconfigured)",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 2414,
+    "title": "fix(slack): route DM replies to original channel, not App Home",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2416,
+    "title": "chore: add detect-secrets baseline and loc check",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2423,
+    "title": "fix(canvas-host): bind to loopback by default",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2429,
+    "title": "added cerebras as a model provider.",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2434,
+    "title": "fix(docker): add Bash 4+ version check for macOS compatibility",
+    "reason": "failed checks; last commit 9 days ago"
+  },
+  {
+    "number": 2494,
+    "title": "Fix chat.send event routing for TUI",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2515,
+    "title": "docs: clarify mobile and companion app availability status",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2530,
+    "title": "fix(gateway): improve auth error for native apps",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2535,
+    "title": "fix(google-antigravity): use 127.0.0.1 instead of localhost for OAuth redirect                 ",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2541,
+    "title": "fix(agents): add error handling to orphaned message cleanup",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 2556,
+    "title": "fix(plugin-install): handle existing plugins and filter workspace deps",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 2557,
+    "title": "fix(agents): preserve tool call/result pairing in history limiting",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2574,
+    "title": "fix(diagnostics-otel): update to @opentelemetry/resources v2.x API",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2580,
+    "title": "Security: SSRF, path traversal, shell injection, and rate limiting protections",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2609,
+    "title": "bugfix: Docker build fails on main: .dockerignore excludes required A2UI paths (apps/shared/ClawdbotKit/Tools/CanvasA2UI, vendor/a2ui/renderers/lit)",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2653,
+    "title": "fix(gateway): respond before writing config in skills.update to prevent connection abort",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2657,
+    "title": "fix: use TLS 1.2 for gemini-cli and google-antigravity OAuth requests via proxy",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2703,
+    "title": "docs(groups): clarify groupAllowFrom vs groups config",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2715,
+    "title": "added Nebius Token Factory as a model provider",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2719,
+    "title": "fix(error): Fix OpenAI's Rate Limit error being classified as Context Overflow error",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2744,
+    "title": "FIX(imessage): preserve signal info in RPC close handler",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 2753,
+    "title": "fix: Support nested packages in pnpm-workspace.yaml (#2745)",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2761,
+    "title": "Security: harden gateway auth exposure",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2772,
+    "title": "fix: search WhatsApp account subdirs for LID mapping files",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2780,
+    "title": "feat(channels): Add WeChat Official Account support via Bridge",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2787,
+    "title": "refactor: improve key tracking in upsert_env function",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2791,
+    "title": "fix: add \"Cache-Control: no-cache\" header to brave api web search requests.",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 2799,
+    "title": "fix(imessage): prevent self-chat and outbound echo loops (#2585)",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2805,
+    "title": "fix: wire onToolResult to dispatcher for verbose tool summaries",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2806,
+    "title": "[AI-Assisted] Fix: Repair tool_use/tool_result pairing for Claude on any provider",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2810,
+    "title": "fix(voice-call): skip stale calls on load to prevent stuck concurrent limit",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2862,
+    "title": "fix: set WorkingDirectory in systemd service for control UI assets",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2884,
+    "title": "fix: Create memory directory and symlink identity files during workspace setup",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2894,
+    "title": "iOS: implement dual-connection gateway architecture with deadlock fix",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2902,
+    "title": "fix(matrix): check if requestOwnUserVerification exists before calling",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2906,
+    "title": "fix: normalize Moonshot thinking signatures on message receipt",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2917,
+    "title": "Slack: fix thread context + prevent reply spillover",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2970,
+    "title": "exec: resilient background mode for coding agents",
+    "reason": "merge conflicts, failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 2990,
+    "title": "fix: Re-arm cron service timer with a delay if already running to prevent missed events.",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 3006,
+    "title": "fix(scripts): use local pnpm binary in run-node.mjs if global is missing",
+    "reason": "failed checks; last commit 8 days ago"
+  },
+  {
+    "number": 3044,
+    "title": "docs: fix references from p-mono to pi-mono",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3045,
+    "title": "[AI-Assisted] fix: preserve pending tasks when subagent completes",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3057,
+    "title": "Fix TUI footer to show the actual model you're using",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3071,
+    "title": "fix: WhatsApp 515 error retry not triggering",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3084,
+    "title": "fix: include stable entry ID in chat.history messages",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3109,
+    "title": "fix(compaction): resolve model via runtime when ctx.model is undefined",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3125,
+    "title": "fix: prevent orphan tool_result errors from streaming failures",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3166,
+    "title": "fix(whatsapp): normalize literal newline escape sequences in outbound messages",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3173,
+    "title": "docs: clarify moltbot/clawdbot CLI naming fallback",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3174,
+    "title": "Telegram: restore types after removing ts-nocheck",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3175,
+    "title": "CLI: allow tui --url client mode",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3178,
+    "title": "fix(extensions): resolve Gemini CLI auth paths on Windows npm installs",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3182,
+    "title": "fix(gateway): use canonical session key in chat.send",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3186,
+    "title": "fix(telegram): sanitize update offset + lock polling",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3188,
+    "title": "fix: detect context_overflow error for auto-compaction",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3194,
+    "title": "fix: skip incomplete tool calls in transcript repair [AI-assisted]",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3196,
+    "title": "docs: clarify auth-profiles.json format for Claude Max setup-tokens",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3207,
+    "title": "fix: use .moltbot for device identity directory",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3223,
+    "title": "[AI] fix: ignore tool calls from aborted assistant turns",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3240,
+    "title": "Fix Docker build failures on Windows/WSL environments",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3247,
+    "title": "[Bug]: Fix session_status tool validation when called with no arguments (#3226)",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3253,
+    "title": "Agents: add per-model fallbacks support",
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3300,
+    "title": "changed chat session selection logic in iMessage",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3322,
+    "title": "fix: merge provider config api into registry model",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3324,
+    "title": "Update Dockerfile to support Homebrew and Go for skill execution",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3326,
+    "title": "fix: respect groupPolicy when explicit group configs exist",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3330,
+    "title": "fix(hooks): use pathToFileURL for Windows ESM dynamic import compatibility",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3335,
+    "title": "Fixes cron jobs",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3337,
+    "title": "fix(macos-app): patch SwiftPM Bundle.module accessor for app bundle",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3357,
+    "title": "fix: ensure exec approval is registered before returning (#2402)",
+    "reason": "too many commits (22)"
+  },
+  {
+    "number": 3362,
+    "title": "fix: auto-repair and retry on orphan tool_result errors",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3364,
+    "title": "refactor(memory): extract vector management to dedicated module",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3368,
+    "title": "fix: sessions navigation, DM thread display, and DM thread delivery regression",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3385,
+    "title": "fix(discord): respect replyToMode in threads",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 3391,
+    "title": "macOS: fix voice wake crash in trimmedAfterTrigger",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3392,
+    "title": "fix(hooks): remove debug console.log statements from session-memory hook",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3396,
+    "title": "Config: gateway.unhandledRejections (warn|exit)",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3401,
+    "title": "fix(memory-lancedb): improve autoCapture with turn-by-turn processing",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3402,
+    "title": "docs(discord): clarify search doesn't support OR/AND operators",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3407,
+    "title": "Fix macOS compatibility in docker-setup.sh",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3410,
+    "title": "fix(sessions): always compute session paths from current environment",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3420,
+    "title": "fix: skip heartbeat wake for subagent exec completions",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3421,
+    "title": "fix(memory-lancedb): improve capture/recall filtering and relevance",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3424,
+    "title": "Use structured concurrency instead of Task.detached in GatewayDiscoveryModel",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3496,
+    "title": "fix(tui): handle /model status and /model list subcommands",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3510,
+    "title": "fix(voice-call): wait for TTS completion before notify hangup",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3513,
+    "title": "fix(docker): add MOLTBOT_STATE_DIR to resolve permission error",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3514,
+    "title": "fix: Render deployment support with CIDR trustedProxies and LLM configuration docs",
+    "reason": "too many commits (52)"
+  },
+  {
+    "number": 3517,
+    "title": "fix: trigger agent response for webchat sessions after restart",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3521,
+    "title": "fix(gemini-auth): handle mise shims and nested node_modules paths",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3534,
+    "title": "Update ad-hoc signing instructions in dev setup",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 3561,
+    "title": "fix: fail fast when both state dirs exist",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 3565,
+    "title": "fix(sessions): truncate at incomplete tool calls instead of synthetic results",
+    "reason": "failed checks; last commit 7 days ago"
+  },
+  {
+    "number": 3568,
+    "title": "fix: preserve parentId chain in transcript entries",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3580,
+    "title": "fix: don't append heartbeat prompt to cron system events",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3587,
+    "title": "fix(message): disable cross-context marker by default (#1782) ",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3591,
+    "title": "CLI: add OpenAI-compatible endpoint auth choice",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3622,
+    "title": "fix(agents): drop orphan tool results",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 3642,
+    "title": "Add repository metadata field for skill transparency",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3647,
+    "title": "fix: sanitize tool arguments in session history",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3649,
+    "title": "docs: remove numeric model selection references and document /models",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3655,
+    "title": "auto-reply: adicionar notifica\u00e7\u00f5es autom\u00e1ticas de conclus\u00e3o de tarefas",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3662,
+    "title": "fix(wizard): handle undefined token input during onboarding",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3686,
+    "title": "fix(security): bind temporary media server to loopback by default",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3687,
+    "title": "fix(security): harden zip extraction path validation",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3691,
+    "title": "fix(voice-call): align OpenAI Realtime STT with GA API format",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3695,
+    "title": "fix(tui): handle /model status and /model list as reserved keywords",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3699,
+    "title": "fix(gateway): add error handling for tailscaleCleanup in shutdown",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3711,
+    "title": "security: harden App Transport Security (ATS)",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3712,
+    "title": "security: mitigate tab-nabbing in UI",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3727,
+    "title": "fix(googlechat): space type detection for modern API",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3735,
+    "title": "Fix: File ID Format Mismatch When Switching from Gemini to OpenAI #3702",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3736,
+    "title": "fix: increase Venice discovery timeout and add retry",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3744,
+    "title": "Gateway: fix device pairing when local connection retries with existing non-silent pending request",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3749,
+    "title": "fix(plugins): invoke before_compaction and after_compaction hooks during compaction",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3760,
+    "title": "fix(signal): preserve case for group IDs in target normalization",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 3768,
+    "title": "fix(subagent): fix subagent thinking override",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 3783,
+    "title": "Fix/3038 cli name moltbot",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3791,
+    "title": "fix: handle OpenAI image_url format in /v1/chat/completions",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3802,
+    "title": "docs: Add Community Plugins section with ClawdBoost",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3806,
+    "title": "fix(ui): quote cmd path for Windows spawn with spaces",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3828,
+    "title": "fix(providers): add \"field required\" to failover error patterns",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 3831,
+    "title": "fix: ignore mDNS socket errors to prevent gateway crashes",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3845,
+    "title": "fix(skills): ignore Python venvs and caches in skills watcher",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 3859,
+    "title": "fix(macOS): keep Not configured from snapping back to remote (AI-assisted)",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3872,
+    "title": "improve bash-tools.exec.ts code quality",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3880,
+    "title": "fix: drop assistant messages with stopReason 'error' to avoid orphaning tool results (#3860)",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3884,
+    "title": "Upgrade GitHub Actions for Node 24 compatibility",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3885,
+    "title": "Upgrade GitHub Actions to latest versions",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3895,
+    "title": "perf: mathematical optimization of vision pipeline via deterministic scaling",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3899,
+    "title": "Add onCompactionStart callback to handle context compaction notifications (#2730)",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3904,
+    "title": "fix(media): detect binary audio by magic bytes to prevent text misidentification",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 3907,
+    "title": "fix(sandbox): use absolute /bin/sh path + add allowedReadPaths config",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3919,
+    "title": "security: harden credential handling, API auth, and archive extraction",
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3921,
+    "title": "fix: sanitize fetch headers to prevent ByteString crash on Unicode (fixes #3897)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 3926,
+    "title": "fix(security): disable browser.evaluateEnabled by default",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3933,
+    "title": "fix(skills): Make skill scripts executable",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3960,
+    "title": "fix: skip control-ui restore when directory is not tracked by git",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3965,
+    "title": "Fix Docker Compose configuration for moltbot deployment",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3973,
+    "title": "fix: enhance npm package integrity checks and include critical files",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3993,
+    "title": "Fix: Plugin hooks registered but never fire #3249",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 3998,
+    "title": "Connect message_sending and message_sent hooks to outbound pipeline",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4003,
+    "title": "chore: update issue templates to use \"OpenClaw\" instead of \"Clawdbot\"",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4009,
+    "title": "fix(agent): sanitize messages after orphan user repair",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4010,
+    "title": " Prevent crash on unhandled fetch rejections (Closes #3974)",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4015,
+    "title": "fix: handle PID reuse in container restart scenarios",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4031,
+    "title": "Fix reply post in thread in slack",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4035,
+    "title": "fix(tui): ensure UI updates when status changes",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4036,
+    "title": "fix: include cause detail in agent connection error diagnostic",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4039,
+    "title": "fix: apply default model aliases even when no user models configured",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4042,
+    "title": "agents: add proactive compaction before request",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4057,
+    "title": "fix: sanitize tool call IDs for Azure OpenAI",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4070,
+    "title": "fix(docker): expose moltbot CLI in Docker image",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4075,
+    "title": "fix(telegram): add missing Provider field in native commands context",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4078,
+    "title": "fix(nextcloud-talk): calculate signature over message text, not JSON body",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4081,
+    "title": "fix(gateway): install unhandled rejection handler in macOS daemon",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4086,
+    "title": "Test/add backoff tests",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4087,
+    "title": "Docs: replace Mermaid blocks with pre-rendered diagram images",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4089,
+    "title": "fix(slack): pass threadId param in message read action",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4095,
+    "title": "Test/add format duration tests",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4097,
+    "title": "fix: classify AWS SSO token errors as auth for model fallback (AI-assisted)",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4109,
+    "title": "fix(cli): bypass config guard for tui --url",
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4116,
+    "title": "Update Dockerfile to node 24",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4137,
+    "title": "[AI-assisted] test(cli): add missing test cases for parseDurationMs",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4181,
+    "title": "fix(whatsapp): resolve Brazilian mobile JID variants (8/9 digit)",
+    "reason": "merge conflicts, failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4196,
+    "title": "fix: add missing firecrawl schema to tools.web.fetch config",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4199,
+    "title": "gateway: auto-approve device pairing for Tailscale-authenticated connections",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4207,
+    "title": "fix: avoid cron self-deadlock when embedded agent calls cron tools",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4208,
+    "title": "fix: enforce allowlist for explicit sends across all channels",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4217,
+    "title": "fix: validate model names in models set/fallbacks commands",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4222,
+    "title": "fix: canvas root should respect agents.defaults.workspace",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 4235,
+    "title": "fix(media): skip audio in extractFileBlocks + hasBinaryAudioMagic defense-in-depth",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4238,
+    "title": "Fix/docker migration atomicity",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4239,
+    "title": "fix: don't skip heartbeat when system events are queued",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4243,
+    "title": "fix: resolve Node.js punycode deprecation warning",
+    "reason": "failed checks; last commit 6 days ago"
+  },
+  {
+    "number": 4249,
+    "title": "fix(telegram): properly nest link tags inside bold/italic formatting",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4253,
+    "title": "Handle \"fetch failed\" unhandled rejections as transient",
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4255,
+    "title": "fix(diagnostics-otel): complete OpenTelemetry v2.x compatibility",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 4262,
+    "title": "Add security architecture diagram to README.md",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4269,
+    "title": "fix: support tool result image format in Control UI",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4278,
+    "title": "docs: add prompt-guard security skill recommendation",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4295,
+    "title": "fix: quote Windows paths with spaces in UI runner command",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4300,
+    "title": "Gateway: prevent OpenAI-compatible client crash on SSE termination",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4312,
+    "title": "fix: ensure model failover works across different providers",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4327,
+    "title": "Gateway Web Chat: add image/file upload (attach, drag-drop, paste)",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4337,
+    "title": "fix(signal): add group-level allowlist support via groups config",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4364,
+    "title": "fix(github-copilot): use gho_ tokens directly without exchange",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4386,
+    "title": "fix(memory): persist dirty flag to prevent false positive on status",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4389,
+    "title": "fix: handle string thread_ts from Slack properly",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4402,
+    "title": "fix: store group messages from non-allowlisted senders as pending context",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4403,
+    "title": "fix(web-fetch): handle network-level fetch errors in fetchFirecrawlContent",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 4426,
+    "title": "docs(gcp): Actualize GCP installation guide, add native install path, Tailscale, and security hardening",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 4432,
+    "title": "docs: update molt.bot links in auto response",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4433,
+    "title": "Docs: clean up remaining rebrand refs",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4441,
+    "title": "fix: support Unicode characters in hybrid search FTS query",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4445,
+    "title": "fix: resolve Antigravity \"unsupported version\" and tool_use schema validation errors",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4450,
+    "title": "fix bug #4366: Error: Config validation failed: plugins.slots.memory: plugin not found: memory-core",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4459,
+    "title": "fix: enable image input for Kimi K2.5 and refresh stale config model definitions",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4467,
+    "title": "fix: DEFAULT_SANDBOX_WORKSPACE_ROOT respects STATE_DIR",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4476,
+    "title": "fix: skip tool calls from aborted assistant messages in transcript repair",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4510,
+    "title": "fix(security): sanitize error responses in OpenAI-compatible APIs",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4516,
+    "title": "fix: drop errored assistant tool calls and their orphan tool_results",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4526,
+    "title": "fix(providers): remove MiniMax from reasoning tag providers",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4550,
+    "title": "fix: sync google-gemini-cli-auth tokens from external CLI (#3803)",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4562,
+    "title": "fix(nostr): use dispatchReplyFromConfig for inbound messages",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4563,
+    "title": "[AI Assisted - Tested] respect supportsReasoningEffort compat flag for reasoning models - AI Assisted",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4567,
+    "title": "Webchat: canonicalize main session key for /new (fix #4446)",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4568,
+    "title": "fix(signal,windows): preserve group ID case and fix npm spawn ENOENT",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4573,
+    "title": "fixed the bug: signal group base64 forced to lowercase ",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4574,
+    "title": "- Fix Docker arm64 image crash (`exec format error`) caused by tag race condition",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4577,
+    "title": "Docker: publish arch-specific tags",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4591,
+    "title": "fix(infra): remove dead restore step for gitignored dist/control-ui/",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4603,
+    "title": " fix: update Antigravity User-Agent to 1.15.8",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4613,
+    "title": "security(crypto): replace SHA-1 with SHA-256 in all hash operations",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 4621,
+    "title": "Refactor Dockerfile for improved dependency management",
+    "reason": "merge conflicts, failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4637,
+    "title": "fix: include day of week in date/time context injection (#4629)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4653,
+    "title": "fix(gateway): improve crash resilience for mDNS and network errors",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4663,
+    "title": "fix: per-profile browser caching to allow parallel connections",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4664,
+    "title": "fix: per-session metadata files to eliminate lock contention",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4679,
+    "title": "fix: correct ARM64 Docker image tagging (issue #4566)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4680,
+    "title": "Set ownership for config and workspace directories",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4682,
+    "title": "fix: read SKILL.md as UTF-8",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4693,
+    "title": "fix: keep main session displayName on outbound sends",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4695,
+    "title": "Fixed the default CLI image to use published GHCR image",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4697,
+    "title": "fix(sessions): prevent displayName overwrite on outbound sends (#4683)",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4702,
+    "title": "fix(windows): resolve command execution and binary detection issues",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4709,
+    "title": "fix(daemon): include user bin dirs in macOS LaunchAgent PATH",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4749,
+    "title": "fix: handle string thread IDs in queue drain for Slack",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4767,
+    "title": "fix(agents): handle read alias required schema",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4769,
+    "title": "fix(macOS): exec approval dialog not showing command details",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4779,
+    "title": "fix: Add UTF-8 encoding to SKILL.md read operation (fixes #4661)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4782,
+    "title": "fix: Auto-discover Ollama models without requiring explicit API key",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4784,
+    "title": "fix(imessage): handle non-JSON output from imsg CLI gracefully",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4793,
+    "title": "hooks: use configured model for slug generator",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4798,
+    "title": "fix(slack): preserve case in target IDs",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4825,
+    "title": "fix(exec): default host to gateway when sandbox disabled",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4828,
+    "title": "Avoid exiting the gateway process on non-fatal unhandled promise rejections",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4844,
+    "title": "fix(agents): skip error/aborted assistant messages in transcript repair",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4845,
+    "title": "fix(docs): use relative links in index.md for GitHub compatibility",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4852,
+    "title": "fix(agents): sanitize tool pairing after compaction and history truncation",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4876,
+    "title": "Fix: Change associative array to indexed array for macos compatibility",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4878,
+    "title": "fix: string/type handling and API fixes (#4537, #4380, #4373, #4547, #4629)",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4881,
+    "title": "docs(plugin): clarify memory-lancedb is bundled (no npm install needed)",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4882,
+    "title": "fix(web_search): strip perplexity/ prefix from model names",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4887,
+    "title": "fix(agents): scope process/exec tools to sessionKey for isolation",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4897,
+    "title": "fix: config logic issues (#4689, #4654)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4901,
+    "title": "Show timezone abbreviation in system prompt",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4922,
+    "title": "fix(agents): ensure parallel tool results have correct parentId",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4936,
+    "title": "fixes #4921: Add addtional error codes to timeout error mapping",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 4991,
+    "title": "fix(web): add timeout to waitForWaConnection() to prevent infinite hangs",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 4997,
+    "title": "fix: classify 404/model-not-found errors as failover reason",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 5000,
+    "title": "fix(hooks): wire up before_compaction and after_compaction hooks",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 5002,
+    "title": "fix(image): increase maxTokens from 512 to 2048 for reasoning models",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 5011,
+    "title": "fix(gemini): strip JSON thoughtSignature from tool calls for Gemini 3+",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 5014,
+    "title": "fix(agents): detect PID reuse in session write lock",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 5027,
+    "title": "fix(auth): use correct OAuth credentials for google-gemini-cli refresh",
+    "reason": "failed checks; last commit 5 days ago"
+  },
+  {
+    "number": 5031,
+    "title": "fix: add network connection error codes to failover classifier",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5032,
+    "title": "fix: re-run sanitization after limitHistoryTurns to fix orphaned tool results",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5036,
+    "title": "docs: improve Slack setup and troubleshooting guide",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5040,
+    "title": "fix(config): migrate audio.transcription with any CLI command",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5042,
+    "title": "fix(macos): ensure exec approval prompt displays the command",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5046,
+    "title": "schtasks: add helpful hint for 'stub received bad data' error",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5061,
+    "title": "fix(tools): add group:web to coding profile",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5064,
+    "title": "fix(auth): update deprecated User-Agent headers",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5068,
+    "title": "fix(mattermost): pass requireMentionOverride to core resolver",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5077,
+    "title": "fix(windows): implement reliable gateway restart via schtasks helper",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5079,
+    "title": "Fix openrouter/auto model",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5080,
+    "title": "fix(reply): fix duplicate block replies by unblocking coalesced payloads",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5097,
+    "title": "fix(ui): prefer session label over displayName in dropdown",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5098,
+    "title": "fix(slack): forward threadId for message.read",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5115,
+    "title": "fix: guard against undefined model.name in Ollama discovery (#5062)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5168,
+    "title": "Fix: force UTF-8 for Windows exec",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5195,
+    "title": "update expose ollama to network settings in docs",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5196,
+    "title": "fix(config): expand audio transcription CLI allowlist to support whisperx",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5201,
+    "title": "Signal: add group mention gating with requireMention config",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5206,
+    "title": "fix: DEFAULT_GIT_DIR in update-cli.ts to match docs",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5228,
+    "title": "Enhance error messages with recovery guidance",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5235,
+    "title": "fix(discord): detect binary content in voice message text",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5236,
+    "title": "fix: resolve model in compaction safeguard for embedded mode",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5237,
+    "title": "fix(tui): truncate long media paths to prevent render crash",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5245,
+    "title": "[Slack] fix: preserve thread context for string threadId in queue drain",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5273,
+    "title": "fix: skill frontmatter fixes + description improvements (35 skills)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5281,
+    "title": "fix: skip audio files by extension in extractFileBlocks",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5302,
+    "title": "docs: clarify Node.js and pnpm requirements for Matrix plugin",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5305,
+    "title": "fix(slack): skip conversations.list API call when all channel entries are IDs",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5312,
+    "title": "fix(slack): skip users.list API call when all user entries are IDs",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5322,
+    "title": "Infra: block zip path traversal during archive extraction",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5334,
+    "title": "fix(gateway): support abort as alias for chat.abort to restore /stop command",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5360,
+    "title": "fix(compaction): add emergency pruning for context overflow",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5373,
+    "title": "fix(swiftlint): update OpenClawProtocol path from legacy MoltbotProtocol",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5389,
+    "title": "Document requirements for postToMainMode on isolated cron jobs",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5401,
+    "title": "fix(media-understanding): detect audio binary by magic bytes to prevent context injection",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5415,
+    "title": "fix: don't skip heartbeat for cron systemEvent jobs with empty HEARTB\u2026",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5427,
+    "title": "fix: skip audio attachments before buffer analysis (#5382)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5428,
+    "title": "fix(Cron): prevent one-shot loop on skip",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5437,
+    "title": "Fix Telegram polling to restart on clean stop (AI-assisted)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5441,
+    "title": "fix(android): resolve WebSocket handshake race condition (#1922)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5447,
+    "title": "fix(schema): preserve sibling properties when resolving $ref",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5449,
+    "title": "fix: wrap waitForCompactionRetry in abortable to release lane lock on timeout",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5458,
+    "title": "fix: set correct file ownership in Dockerfile (#5450)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5461,
+    "title": "Ollama: add health probe + retry, watchdog, and systemd unit",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5467,
+    "title": "Fix: make embedded compaction wait abortable",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5469,
+    "title": "docs: add Portkey AI gateway integration",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5475,
+    "title": "fix(android): use explicit software provider for Ed25519 on all API levels",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5477,
+    "title": "chore(macos-app): Fix styles for chat window to follow MacOS theme colors",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5485,
+    "title": "chore(restart-mac-script): Update restart-mac.sh script",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5495,
+    "title": "fix(android): re-check microphone permission when activity resumes",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5496,
+    "title": "Fix: Windows path separators stripped in Gateway scheduled task",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5498,
+    "title": "Cron: honor next-heartbeat",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5499,
+    "title": "fix(voice-call): wait for session creation before sending config update",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5500,
+    "title": "Fix #5290 Bedrock Auto Discovery fails to retrieve or support Inferen\u2026",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5503,
+    "title": "fix(node): use correct systemd service name for node install (#2855)",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5507,
+    "title": "docs(security): redaction guidance + quick hardening checklist",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5509,
+    "title": "Fix TUI crash when terminal window is too narrow",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5514,
+    "title": "Slack: fix threadId ignored on read + thread_broadcast dropped",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5516,
+    "title": "fix(config): clamp maxTokens to contextWindow to prevent invalid configurations",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5521,
+    "title": "perf(workspace): optimize template loading for better performance",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5525,
+    "title": "Add plugin hook to resolve canonical RoomKey for session identity and FIFO routing",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5537,
+    "title": "fix(voice-call): hang up rejected inbound calls",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5542,
+    "title": "fix(discord): Add thread archive/lock support to channel-edit action",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5555,
+    "title": "fix: skip audio/video from text extraction in extractFileBlocks",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5561,
+    "title": "fix(telegram): auto-restart on timeout + lower API timeout to 60s",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5588,
+    "title": "fix(media): skip binary audio in file extraction to prevent false UTF-16 detection",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5593,
+    "title": "fix(pi-embedded-runner): force-clear stuck embedded runs after timeout",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5601,
+    "title": "fix: use configured model in llm-slug-generator instead of hardcoded defaults",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5618,
+    "title": "fix(signal): preserve Base64 group ID case",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5622,
+    "title": "fix(onboard): parse space-separated channel allowlist entries",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5624,
+    "title": "add support_human_readable_time_format in cron",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5630,
+    "title": "refactor: extract unified withTimeout utility",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5638,
+    "title": "fix: rewrite sessionFile paths during state dir migration",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5646,
+    "title": "Doctor: rewrite legacy sessionFile paths",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5649,
+    "title": "fix(security): harden file permissions and header merging",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5656,
+    "title": "fix(macos): prevent crash on launch when no microphone available",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5665,
+    "title": "fix: match group JIDs in groupAllowFrom allowlist",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5683,
+    "title": "fix(cron): default enabled=true + gateway retry logic",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5688,
+    "title": "fix: recognize versioned node binaries like node24 (openSUSE)",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5693,
+    "title": "fix(chat): display error messages when LLM requests fail",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5705,
+    "title": "fix(venice-models): improve discovery reliability with retry, timeout, and caching",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5738,
+    "title": "Agents: fix orphaned toolResult after history truncation",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5745,
+    "title": "fix(telegram): recognize 'timed out' errors as recoverable",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5752,
+    "title": "fix: scope rate_limit cooldowns per-model instead of per-profile",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 5808,
+    "title": "fix(memory): truncate oversized chunks before embedding",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5817,
+    "title": "fix: strip old images during compaction to prevent 413 session bloat",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5821,
+    "title": "fix(gateway): add timeout to readJsonBody to prevent Slowloris DoS",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5823,
+    "title": "fix(config): exit cleanly on invalid config instead of high CPU loop",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5866,
+    "title": "feat: add optional Docker official repo APT source",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5867,
+    "title": "Android: Add BouncyCastle Ed25519 fallback and gateway token UI",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5869,
+    "title": "fix: add context window info to /usage full footer",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5874,
+    "title": "fix(logging): add safe-regex validation to prevent ReDoS in parsePattern",
+    "reason": "too many files changed (104)"
+  },
+  {
+    "number": 5876,
+    "title": "docs(AGENTS): add absolute dates convention for memory files",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5880,
+    "title": "fix(wizard): resume interrupted installation from last completed step",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5882,
+    "title": "fix(security): prevent ReDoS in session filter patterns (#5123)",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5884,
+    "title": "fix: curly lint errors and formal conformance fork permissions",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5922,
+    "title": "fix(security): add instruction confidentiality directive to system prompt",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5923,
+    "title": "fix(security): add input encoding detection and obfuscation decoder",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5924,
+    "title": "fix(security): add advanced multi-turn attack detection",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5927,
+    "title": "perf: optimize workspace setup and Chrome extension asset loading",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5945,
+    "title": "fix: use configured model for slug generator (AI-assisted)",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5950,
+    "title": "Improvement/windows shell enhancement",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5952,
+    "title": "feat(tools): add fs.restrictToWorkspace config option",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5958,
+    "title": "fix(cron): normalize delivery target comparison to prevent double-delivery",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5977,
+    "title": "fix(ui): handle optional agentId and add updateCronJob function",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5982,
+    "title": "fix: sanitize model reasoning blocks from Discord output",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5988,
+    "title": "feat(auth): sync Claude Code CLI OAuth credentials for auto-refresh",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 5992,
+    "title": "Fix: /status shows correct think level when used with /think (fixes #5919)fix(auto-reply): /status shows correct think level when combined with\u2026",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6000,
+    "title": "fix(browser): add CORS headers for chrome-extension:// origins",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6001,
+    "title": "fix: trigger model failover on malformed tool-call JSON",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6007,
+    "title": "fix(cron): auto-map agentId to accountId for Discord deliveries",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6013,
+    "title": "feat: add openai-codex/gpt-5.2 to xhigh thinking models",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6014,
+    "title": "Agents: improve quota exhaustion fallback detection",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6015,
+    "title": "CLI: clarify Moonshot AI/Kimi auth option labels based on user feedback",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6017,
+    "title": "feat(hooks): add systemPrompt and tools to before_agent_start event",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6025,
+    "title": "signal: resolve mentions in inbound messages",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6033,
+    "title": "fix(app:macos): \u3010 OpenClaw \u21c4 clawdbot \u3011-  Peekaboo Bridge discovery after the OpenClaw rename",
+    "reason": "too many commits (26)"
+  },
+  {
+    "number": 6043,
+    "title": "fix: clean up session locks after timeout to prevent message loss",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6048,
+    "title": "Fix typo in FAQ regarding model configuration command",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6051,
+    "title": "feat(memory): add Bun sqlite compatibility",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6053,
+    "title": "fix: use 400K context window instead of 200K if the model allows (gpt-5.2)",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6060,
+    "title": "feat(onboarding): add Memory Optimization step to onboarding wizard",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6064,
+    "title": "fix(daemon): prefer bundled node from install-cli.sh over system node",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6079,
+    "title": "fix(media): skip audio files regardless of text-like byte content",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6089,
+    "title": "fix(slack): add reactionNotifications config check to reactions handler",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6093,
+    "title": "fix(discord): enable set-presence action from agent context",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6094,
+    "title": "auto-reply: ignore HTML comments in heartbeat check",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6095,
+    "title": "feat(gateway): support modular guardrails extensions for securing against indirect prompt injections and other agentic threats",
+    "reason": "too many commits (42)"
+  },
+  {
+    "number": 6100,
+    "title": "fix: remove whitespace in MEDIA token for auto-attachment",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6103,
+    "title": "feat(hooks): add agent:context_overflow event for context death handling",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6104,
+    "title": "fix(ui): add tick monitoring to browser WebSocket client",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6108,
+    "title": "Fix compaction producing empty summary when ctx.model is undefined (#6083)",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6110,
+    "title": "refactor: simplify boolean logic using nullish coalescing",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6111,
+    "title": "fix: detect float underflow in duration parsing",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6112,
+    "title": "refactor: add early return for invalid Authorization headers",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6113,
+    "title": "support ipv6",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6116,
+    "title": "refactor: add explicit type assertion in resolveOptionFromCommand",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6128,
+    "title": "Fail closed when Telnyx webhook public key is missing (voice-call provider)",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6136,
+    "title": "fix(agents): cast streamParams to allow cacheRetention property assignment",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6139,
+    "title": "Config Reload button not clearing unsaved changes indicator",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6192,
+    "title": "Telegram: fix DM Topics thread routing",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6193,
+    "title": "fix(browser): default to openclaw profile instead of chrome extension relay",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6196,
+    "title": "iOS: wire node commands and incremental TTS",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6204,
+    "title": "Simplify ownership commands in hetzner.md",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6255,
+    "title": "fix(media): expand ~ in CLI commands and exclude audio from text extraction",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6265,
+    "title": "feat(whatsapp): add pairing owner notification",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6266,
+    "title": "fix: disable developer role for Moonshot provider",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6273,
+    "title": "fix: handle EPIPE errors gracefully in daemon operations",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6283,
+    "title": "feat(telegram): Add message content filtering",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6302,
+    "title": "fix: Add timeouts to prevent indefinite hangs (issues #4954, #4956, #5122)",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6307,
+    "title": "build(deps): bump golang.org/x/net from 0.24.0 to 0.38.0 in /scripts/docs-i18n in the go_modules group across 1 directory",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6316,
+    "title": "fix: unconditionally classify 'fetch failed' TypeErrors as transient network errors.",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6329,
+    "title": "Fix signal-cli installation on ARM64 architectures",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6338,
+    "title": "fix(agent-runner): drain followup queue on exception",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6374,
+    "title": "fix(gateway): release session locks before SIGUSR1 restart",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6378,
+    "title": "fix(cli): escape brackets in zsh completion option descriptions",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6382,
+    "title": "fix(cli): silence Powerlevel10k Zsh warning from completion script",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6387,
+    "title": "docs: add Mistral provider setup guide",
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6391,
+    "title": "fix: route logs to stderr during completion script generation",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6419,
+    "title": "fix(ui): cap exec-approval command height to keep buttons visible",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6430,
+    "title": "feat(protocol): include agent identity in hello-ok handshake response",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6432,
+    "title": "fix: websocket base path in reverse proxy deployments",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6433,
+    "title": "fix: remove stdout pollution in completion handler",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6435,
+    "title": "fix: filter non-user messages in discord handler",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6436,
+    "title": "docs: add mistral provider configuration guide",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6437,
+    "title": "fix: implement fork bomb prevention with exponential backoff",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6462,
+    "title": "CLI Performance: Lazy Loading, Build Optimization, and Registry Refactor",
+    "reason": "too many commits (23)"
+  },
+  {
+    "number": 6484,
+    "title": "docs: add LiteLLM + Nebius integration guide",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6500,
+    "title": "feat(chrome-extension): auto-reattach debugger after page navigation",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6501,
+    "title": "Chore/openclaw issue templates",
+    "reason": "failed checks; last commit 4 days ago"
+  },
+  {
+    "number": 6502,
+    "title": "fix(tui): skip empty text for tool-only assistant turns",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6505,
+    "title": "fix(whatsapp): use actual filename for document sends instead of hardcoded 'file'",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6510,
+    "title": "feat: add commandAllowFrom for independent command access control in groups",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6511,
+    "title": "Fix: allow memory flush after compaction during previous flush",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6512,
+    "title": "Claude/setup open claw agent f v sqk",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6517,
+    "title": "fix(matrix): pass accountId through outbound chain to resolveMatrixClient",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6522,
+    "title": "fix(cron): deliver original message when agent response is heartbeat-only",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6532,
+    "title": "Web UI: Fix drag and drop image files opening in new tab instead of uploading (#6525)",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6534,
+    "title": "feat(slack): include thread metadata in agent context",
+    "reason": "too many commits (41)"
+  },
+  {
+    "number": 6546,
+    "title": "Reply: avoid typing before text in message mode",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6553,
+    "title": "feat(slack): expose thread-reply action",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6556,
+    "title": "fix(cli): guard os.networkInterfaces under restricted envs",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6559,
+    "title": "Fix LiteLLM reasoning-tag handling + fallback to <think> content",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6577,
+    "title": "fix: add null checks for stdout/stderr when using inherit-stdio fallback",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6578,
+    "title": "fix: exclude .venv and __pycache__ from skills file watcher",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6582,
+    "title": "fix(steer): prevent cross-thread reply contamination in queue mode",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6588,
+    "title": "feat(channels): add 'confirming' dmPolicy mode for owner-approved responses",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6591,
+    "title": "fix(signal): process all inbound attachments in parallel",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6603,
+    "title": "fix: use allowAny flag instead of size check for model override validation (#6573)",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6607,
+    "title": "feat(web-search): add Brave Search API base URL override",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6608,
+    "title": "fix: preserve iMessage accountId across config-triggered restarts",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6612,
+    "title": "Add Neo4j skill for AGI relational reasoning",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6614,
+    "title": "fix(ui): handle assistant stream events to display full responses in control UI",
+    "reason": "merge conflicts, failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6624,
+    "title": "Web Configure Wizard: channels + skills + agent runtime + diff + doctor tools",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6630,
+    "title": "feat(hooks): add agent:turn_start and agent:turn_end lifecycle events",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6632,
+    "title": "fix(cli-runner): replace {model} placeholder in resumeArgs",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6641,
+    "title": "feat(ui): add per-code-block copy button in chat",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6663,
+    "title": "Web UI: handle drag-drop image attachments",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6672,
+    "title": "fix: clear Playwright colorScheme override for Chrome extension relay",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6677,
+    "title": "fix(tts): always load fresh config for voice selection",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6683,
+    "title": "feat(config): add supportsStrictMode compat option for model definitions",
+    "reason": "failed checks; last commit 3 days ago"
+  },
+  {
+    "number": 6753,
+    "title": "fix(webchat): canonicalize session key alias for new session button",
+    "reason": "too many commits (70)"
+  },
+  {
+    "number": 6968,
+    "title": "Add LM Studio onboarding option",
+    "reason": "too many commits (23)"
+  },
+  {
+    "number": 7068,
+    "title": "Cheery-picked Refactor part 1",
+    "reason": "too many commits (40)"
+  },
+  {
+    "number": 7480,
+    "title": "feat: Add CoreMemories hierarchical memory system",
+    "reason": "too many commits (23)"
+  },
+  {
+    "number": 7636,
+    "title": "feat(memory-lancedb): add hybrid search (BM25 + vector)",
+    "reason": "too many commits (63)"
+  },
+  {
+    "number": 7742,
+    "title": "Claude/openclaw payload integration wtyf0",
+    "reason": "too many commits (81)"
+  },
+  {
+    "number": 7900,
+    "title": "Dify support",
+    "reason": "too many commits (21)"
+  },
+  {
+    "number": 7944,
+    "title": "Add Sarvam AI provider",
+    "reason": "too many commits (22)"
+  },
+  {
+    "number": 7992,
+    "title": "Pull Openclaw",
+    "reason": "too many commits (51)"
+  },
+  {
+    "number": 8208,
+    "title": "Refactor extensions, integrate Joler (Maximo Primo), and update confi\u2026",
+    "reason": "merge conflicts; last commit 5 days ago"
+  },
+  {
+    "number": 8621,
+    "title": "Bonsai support 13277591266394369658",
+    "reason": "too many files changed (780)"
+  },
+  {
+    "number": 8725,
+    "title": "refactor(openclaw): clean up legacy moltbot/clawdbot and restore mandate",
+    "reason": "too many files changed (168)"
+  },
+  {
+    "number": 8899,
+    "title": "feat(hooks): Add Claude Code-style hooks system",
+    "reason": "too many commits (27)"
+  },
+  {
+    "number": 8939,
+    "title": "Claude/review self aware architecture 3 ynpt",
+    "reason": "too many commits (25)"
+  },
+  {
+    "number": 9108,
+    "title": "fix(auth): improve error message for missing provider API key",
+    "reason": "too many commits (34)"
+  },
+  {
+    "number": 9113,
+    "title": "docs: Document WhatsApp store locking with external CLI tools",
+    "reason": "too many commits (77)"
+  }
+]
